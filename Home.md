@@ -6,7 +6,7 @@
 
 Method developed by Morissa Benson (CD3 Vice Chair, Nebraska GOP) and first worked out in the **[Cedar County audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)** in her Nebraska Election Analysis wiki. This wiki applies the same locked formula to Texas. Data: Texas Secretary of State (SOS) election results: 2022 general and March 2022 primaries (official, results.texas-election.com) and the 2026 general and March 2026 primaries (goelect.txelections.civixapps.com; general unofficial), plus SOS early-voting turnout rosters for mail ballots. County populations are U.S. Census Bureau Vintage 2025 estimates. Compiled Nov 19 2026.
 
-## Pages
+## Contents
 
 Start with the Cedar County audit. That is where the method began. These pages then apply it to Texas: one county (Culberson, the Texas ceiling), then the 17 counties that lost Democratic primary voters, then every county and the statewide formula.
 
