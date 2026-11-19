@@ -1,6 +1,6 @@
 # Floor and Ceiling Counties
 
-> **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters, D ÷ (D + R). These pages measure a pattern; they make no claim about intent, fraud or cause.
+> **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters: Democratic primary votes ÷ (Democratic + Republican primary votes). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 ## How to read floor and ceiling counties
 

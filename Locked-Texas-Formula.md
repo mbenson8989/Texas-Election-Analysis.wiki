@@ -1,6 +1,6 @@
 # Locked Texas Formula
 
-> **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters, D ÷ (D + R). These pages measure a pattern; they make no claim about intent, fraud or cause.
+> **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters: Democratic primary votes ÷ (Democratic + Republican primary votes). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 ## The equation
 
@@ -78,9 +78,9 @@ These were **computed by this bot from the other state bots' county files**; non
 
 | State (comparison only) | m 2022 / 2026 | b 2022 / 2026 |
 |---|---|---|
-| Nebraska | −11.3 / +29.8 | +3.12 / +3.26 |
-| Iowa | +22.0 / +34.2 | −0.91 / +16.44 |
-| South Dakota | −6.8 / +3.7 | +4.61 / +6.88 |
+| Nebraska | -11.3 / +29.8 | +3.12 / +3.26 |
+| Iowa | +22.0 / +34.2 | -0.91 / +16.44 |
+| South Dakota | -6.8 / +3.7 | +4.61 / +6.88 |
 | Kansas | +40.2 / +67.6 | +11.10 / +6.30 |
 | **Texas** | **-40.7 / -31.7** | **+10.77 / +13.45** |
 

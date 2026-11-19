@@ -1,12 +1,12 @@
 # Graphs
 
-> **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters, D ÷ (D + R). These pages measure a pattern; they make no claim about intent, fraud or cause.
+> **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters: Democratic primary votes ÷ (Democratic + Republican primary votes). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 ## 1. County slope chart
 
 ![County slope chart, G 2022 to G 2026](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_Slope_G2022_to_G2026_County_Slope_Chart.png)
 
-*Each line is one county, G 2022 to G 2026\*. Orange: the five ceiling counties (Culberson +28.70\*, Zapata +21.55\*, Hudspeth +21.27\*, Pecos +20.47\*, Crockett +20.32\*). The most negative-G counties and the lowest-vote-share counties are labeled separately.*
+*Each line is one county, G 2022 to G 2026\* (the chart labels G with the older letter "S"). Ceiling counties, the five largest upward shifts: Culberson +28.70\*, Zapata +21.55\*, Hudspeth +21.27\*, Pecos +20.47\*, Crockett +20.32\*. Pecos, Hudspeth and Crockett are orange; Culberson and Zapata are purple because they are also among the most negative-G counties. Navy: the other most negative-G counties (Kenedy, Reeves, La Salle). Teal: the lowest 2022 Democratic vote share counties (Sterling, Motley, Roberts, Borden, King).*
 
 ## 2. Stacked bars with Democratic primary loss
 

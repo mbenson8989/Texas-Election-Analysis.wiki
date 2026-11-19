@@ -1,6 +1,6 @@
 # Bottom-Up Reverse Math
 
-> **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters, D ÷ (D + R). These pages measure a pattern; they make no claim about intent, fraud or cause.
+> **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters: Democratic primary votes ÷ (Democratic + Republican primary votes). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 The same arithmetic at three levels, from one county up to the whole state. Denominator: total ballots cast (SOS county turnout).
 
@@ -13,6 +13,8 @@ The same arithmetic at three levels, from one county up to the whole state. Deno
 | ΔG = vote-share growth − registration-share change | 13.80 − (-14.91) = **+28.70 points*** |
 | Reverse step: ΔG − registration-share loss | 28.70 − 14.91 = 13.80 (the vote-share surplus) |
 | Gap in votes | 506* − 328 × (241 ÷ 452) = **about +331*** |
+
+The step values are computed from unrounded figures (vote-share growth 13.797, primary-share change -14.907, ΔG 28.704), so the rounded numbers shown can differ by 0.01 when added.
 
 Culberson is tiny (2,267 people; 867 ballots in 2026\*). Its Democratic primary voters fell from 452 to 241 while Republican primary voters rose from 62 to 89, so a few hundred primary voters drive most of its ΔG.
 
@@ -48,14 +50,14 @@ These are the only Texas counties that run the residual step, largest to smalles
 
 Groups are set by geography and Census demographics, not by the 2026 result. Pooled values sum votes and ballots across the group.
 
-| Group | Counties | Dem vote share | Dem primary share | Vote-share growth* | Reg-share change | Pooled ΔG* | County mean ΔG* (range) | Counties with ΔG > 0 | Implied extra votes* |
+| Group | Counties | Dem vote share | Dem primary share | Vote-share growth* | Reg-share change | Pooled ΔG* | County mean ΔG* (range) | Counties with ΔG > 0 | Implied extra votes* (sum of county values) |
 |---|---|---|---|---|---|---|---|---|---|
 | Big-7 metros (demographic "floor" tier) | 7 | 55.24% → 62.70%* | 48.14% → 63.59% | +7.46 | +15.45 | -7.99 | -8.13 (-11.65 to -5.81) | 0 | -394,834 |
 | Border/Valley + Hispanic-majority (demographic "ceiling" tier) | 66 | 49.03% → 60.43%* | 53.58% → 60.71% | +11.40 | +7.13 | +4.27 | +8.27 (-7.32 to +28.70) | 57 | +46,832 |
 | All other counties (middle tier) | 181 | 28.94% → 38.77%* | 19.03% → 32.72% | +9.83 | +13.69 | -3.86 | +0.52 (-11.60 to +10.21) | 107 | -151,681 |
 | All 254 counties | 254 | 43.86% → 52.89%* | 35.50% → 50.54% | +9.03 | +15.04 | -6.00 | +2.30 (-11.65 to +28.70) | 164 | -499,683 |
 
-Statewide, the "implied extra votes" sum to **-499,683\***, i.e. *negative*: across Texas the Democratic primary electorate grew faster than the Democratic general-election vote. The 17 loss counties together give a gap of +11,290\* votes and implied extra votes of +8,318\*. The big-7 metros (Harris, Dallas, Tarrant, Bexar, Travis, Collin, Denton) all have negative ΔG (-11.65 to -5.81).
+Statewide, the county "implied extra votes" sum to **-499,683\*** (each county's ballots × ΔG ÷ 100, added up; multiplying statewide ballots by the pooled ΔG instead would give a different figure), i.e. *negative*: across Texas the Democratic primary electorate grew faster than the Democratic general-election vote. The 17 loss counties together give a gap of +11,290\* votes and implied extra votes of +8,318\*. The big-7 metros (Harris, Dallas, Tarrant, Bexar, Travis, Collin, Denton) all have negative ΔG (-11.65 to -5.81).
 
 > **Hypothesis label.** Turning ΔG into "implied extra votes" (ballots × ΔG ÷ 100) and calling them injected or offset votes is a hypothesis the arithmetic cannot test. The same number reflects turnout changes, crossover voting in open primaries, contested local primaries and any other cause. In Texas the result also depends on the baseline: other baselines checked earlier in this project (2024 Senate share, the 2022–2024 primary trend, the 2022/2026 average primary share) turn the statewide total positive, so even its sign is not robust.
 
