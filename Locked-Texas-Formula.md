@@ -2,6 +2,39 @@
 
 > **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters: Democratic primary votes ÷ (Democratic + Republican primary votes). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
+## Texas fitted equation (final)
+
+**Texas equation (all 254 counties, least squares, each county weighted equally):**
+
+```
+ΔG = 7.96 + 0.892 × (registration share drop)
+```
+
+- **ΔG** = G(2026\*) − G(2022), in percentage points, as defined below.
+- **Registration share drop** = R2022 − R2026, in percentage points. It is the template's line 9 with the sign flipped, so a positive drop means the Democratic primary share fell. R is the Democratic share of Governor-primary voters, Texas's stand-in for registration share.
+- Morissa's Nebraska Locked page has no fitted equation, so there was no published Nebraska form to copy. This uses the same variables, units and sign conventions as the Nebraska formula (ΔG and R in points, change = 2026 − 2022), with Texas's primary-share stand-in in place of registered-Democrat share.
+
+| Fit | n | Constant (SE) | Multiplier (SE) | R² | Residual SE (pts) |
+|---|---|---|---|---|---|
+| All 254 counties (final) | 254 | +7.96 (0.28) | +0.892 (0.032) | 0.757 | 3.09 |
+| Without King (R2022 = 0) | 253 | +7.99 (0.28) | +0.894 (0.032) | 0.760 | 3.08 |
+| Weighted by 2026 ballots\* (sensitivity) | 254 | +6.89 (0.41) | +0.887 (0.028) | 0.795 | 2.33 (weighted RMS) |
+
+The registration share drop runs from -23.94 points (Democratic primary share rose most) to +14.91 (Culberson); the median county is -5.47. The share fell in 24 counties, and 17 of those lost Democratic primary voters outright.
+
+**Built-in coupling.** ΔG = (vote-share growth) + (registration share drop) exactly, so the drop is on both sides of the equation. If Democratic vote share did not change at all, the fit would come out as constant 0 and multiplier +1.000. Most of the 0.892 is therefore mechanical. The same fit rewritten for vote-share growth alone is `vote-share growth = 7.96 − 0.108 × (registration share drop)` (SE 0.032, R² 0.044). Vote share rose about 8 points almost everywhere and rose slightly *less* where the primary share fell more.
+
+**Forward-fit equations (final, 254 counties each, unweighted):**
+
+```
+2022:   G = −40.7 × (R ÷ 100) + 10.77    (R² 0.65, residual SE 6.61)
+2026*:  G = −31.7 × (R ÷ 100) + 13.45    (R² 0.63, residual SE 5.29)
+```
+
+These are the S = m × (D/100) + b fits from earlier Texas reports, written in this page's letters (details in [Forward-fit constants](#forward-fit-constants-texas) below).
+
+> **Hypothesis label.** These equations describe how Texas counties moved. They are an analytical model, not proof of added or injected votes. The constant and multiplier also depend on the primary-share stand-in, which moves with crossover voting in open primaries. **\*2026 figures are unofficial** (SOS election 53815 not yet marked official).
+
 ## The equation
 
 - **S** (Democratic vote share) = Democratic governor votes ÷ total ballots cast (SOS county turnout figure) × 100
