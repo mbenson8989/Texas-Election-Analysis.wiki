@@ -15,7 +15,8 @@ Start with the Cedar County audit. That is where the method began. These pages t
 3. [Locked Texas Formula](Locked-Texas-Formula): the equation, Texas's primary-share stand-in, a blank fill-in template, and the forward-fit constants
 4. [Floor and Ceiling Counties](Floor-and-Ceiling): the counties at the top and bottom of ΔG
 5. [Graphs](Graphs): ΔG by population, slope chart, stacked bars, vote-share vs primary-loss bars, mail-ballot check
-6. [254-County Data (CSV)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_254_County_Governor_DeltaG.csv): every county's votes, ballots, primary counts, G and ΔG, largest to smallest
+6. [Texas County PDF Information](Texas-County-PDF-Information): all 254 counties in a 12-page PDF table: Democratic primary voters ("registration"), Democratic governor votes and total ballots, 2022 vs 2026, with changes
+7. [254-County Data (CSV)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_254_County_Governor_DeltaG.csv): every county's votes, ballots, primary counts, G and ΔG, largest to smallest
 
 ## Statewide at a glance
 
