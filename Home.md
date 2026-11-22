@@ -2,6 +2,8 @@
 
 **Version 1, built Nov 19 2026 11:05 CST; layout fixes Nov 19 2026 12:24 CST**
 
+New here? [Start with the README](README)
+
 > **\*2026 figures are unofficial and not certified by the Texas Secretary of State** (SOS results site, election 53815, still marked not official on Nov 19 2026; state canvass pending). Governor race unless a page says otherwise. Votes are votes for the Democratic candidate. **Texas has no party registration:** everywhere these pages say "registration share," Texas uses the same-year Democratic share of Governor-primary voters: Democratic primary votes ÷ (Democratic + Republican primary votes). These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 Method developed by Morissa Benson (CD3 Vice Chair, Nebraska GOP) and first worked out in the **[Cedar County audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)** in her Nebraska Election Analysis wiki. This wiki applies the same locked formula to Texas. Data: Texas Secretary of State (SOS) election results: 2022 general and March 2022 primaries (official, results.texas-election.com) and the 2026 general and March 2026 primaries (goelect.txelections.civixapps.com; general unofficial), plus SOS early-voting turnout rosters for mail ballots. County populations are U.S. Census Bureau Vintage 2025 estimates. Compiled Nov 19 2026.
