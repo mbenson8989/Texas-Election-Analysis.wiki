@@ -151,13 +151,15 @@ The method was first worked out in Morissa Benson's [Cedar County Audit](https:/
 
 ## The reverse-factoring method in brief
 
-1. **Two shares per county, per year.** For each of the 254 counties, in 2022 and in 2026\*, take (a) the Democratic share of all ballots cast in the governor's race and (b) the Democratic share of March governor-primary voters, which is Texas's stand-in for registration.
-2. **The gap, G.** G = (a) − (b). **ΔG** is how much that gap changed from 2022 to 2026\*.
-3. **Reverse math.** In the 17 counties where the number of Democratic primary voters fell, the calculation works backward from the official totals: it takes out the part of the change explained by the lost primary voters and shows what is left over. That leftover is a hypothesis to investigate, not a finding.
-4. **Floor and ceiling.** The county with the lowest ΔG (Denton, −11.65\*) is the floor, and the highest (Culberson, +28.70\*) is the ceiling. Every other county falls between them. See [Floor and Ceiling](Floor-and-Ceiling).
-5. **Checked against the source.** Every number in the county PDF was recomputed from the raw SOS files by a separate script before publication, with 0 mismatches.
+1. **Two shares per county, per year.** For each of the 254 counties, in 2022 and in 2026\*, take (a) the Democratic share of all ballots cast in the governor's race and (b) **D**, the Democratic share of March governor-primary voters. Texas has no party registration, so D is a **proxy (stand-in) for Democratic registration share**, not registration itself.
+2. **The surplus, S.** S = (a) − D, in percentage points: the Democratic share of all ballots minus the Democratic primary share.
+3. **The Texas line.** Graph every county's S against its D and fit one straight line: **S = multiplier × (D/100) + offset**. Texas's own 254 counties, weighted equally, give:
+   - **2022 (proposed locked):** S = −40.72 × (D/100) + 10.77, R² 0.652
+   - **2026\* (provisional, unofficial):** S = −31.69 × (D/100) + 13.45, R² 0.629. The 2026 line uses unofficial figures and will be refit after the state canvass.
+4. **Residuals, floor and ceiling.** A county's residual is its actual S minus the S the line predicts. Counties far above the line set the ceiling, and counties far below it set the floor. See [Locked Texas Formula](Locked-Texas-Formula) for the lists.
+5. **Checked against the source.** Two independent programs rebuilt every county figure and both fits from the raw SOS files and agreed on all 9,450 cells compared, with 0 mismatches.
 
-Full details are on [Bottom-Up Reverse Math](Reverse-Math) and [Locked Texas Formula](Locked-Texas-Formula). The [README](README) explains it all in plain language. This is an analytical model, with evidence for and against. It is not proof of anything.
+Full details are on [Locked Texas Formula](Locked-Texas-Formula). The [README](README) explains it all in plain language. This is an analytical model, with evidence for and against. It is not proof of anything.
 
 ## Texas laws cited in the Attorney General letter
 
