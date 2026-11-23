@@ -8,6 +8,7 @@
 6. [Locked Texas Formula](Locked-Texas-Formula)
 7. [Graphs](Graphs)
 8. [Texas County PDF Information](Texas-County-PDF-Information)
+9. [Resources](Resources)
 
 [254-County Data (CSV)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_254_County_Governor_DeltaG.csv)
 
