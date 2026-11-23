@@ -11,7 +11,7 @@ Method developed by Morissa Benson (CD3 Vice Chair, Nebraska GOP) and first work
 > [!IMPORTANT]
 > **📂 Resources: AG letter, all 254 county clerk letters, voting-equipment table, SOS sources**
 >
-> ## [➡️ Open the Resources page](Resources)
+> ## [➡️ Open the Resources page](https://github.com/mbenson8989/Texas-Election-Analysis/wiki/Resources)
 >
 > Download the letter to the Texas Attorney General (PDF and Word), the 254 county clerk letters grouped by region (ZIP), the county voting-equipment table, and the Texas SOS data sources.
 
