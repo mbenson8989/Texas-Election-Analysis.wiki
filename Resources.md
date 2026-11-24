@@ -2,11 +2,11 @@
 
 > **\*2026 figures are unofficial.** The Texas Secretary of State still marks the November 3, 2026 general election as unofficial, and the state canvass is pending. Texas has no party registration, so wherever this wiki says "registration," it means the Democratic share of governor-primary voters.
 
-This page collects the documents, data sources, and laws behind the Texas Election Analysis in one place.
+This page collects the documents, data sources, laws, equipment records, and graphics behind the Texas Election Analysis in one place. Everything here is offered as analysis. Nothing on this page is an accusation against any county, official, or vendor.
 
 ## Letter to the Texas Attorney General
 
-A draft letter asking the Attorney General of Texas to confirm, publicly, whether cast vote records are open to the public after the final canvass under Election Code § 1.012(f) and the Public Information Act, and to help make sure 2026 election records are kept for the full preservation period. It cites the Guarantee Clause (U.S. Const. art. IV, § 4) and the Article II enforcement-duty language in Executive Order 14399. It is respectful and non-accusatory, and it presents the Texas analysis as a hypothesis, not proof.
+The final letter to Attorney General Ken Paxton, asking his office to confirm, publicly, whether cast vote records are open to the public after the final canvass under Election Code § 1.012(f) and the Public Information Act, and to help make sure 2026 election records are kept for the full preservation period. It cites the Guarantee Clause (U.S. Const. art. IV, § 4) and the Article II enforcement-duty language in Executive Order 14399. It is respectful and non-accusatory, and it presents the Texas analysis as a hypothesis, not proof.
 
 - [Download the Attorney General letter (PDF)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/Texas_Attorney_General_Letter.pdf)
 - [Download the Attorney General letter (Word)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/Texas_Attorney_General_Letter.docx)
@@ -145,6 +145,175 @@ The first 25 counties by population are shown here. The [full 254-county table](
 
 Please treat this as a snapshot of Verified Voting's records as of the retrieval date. County equipment can change, and official questions about a county's system should be confirmed with the county or the Texas Secretary of State.
 
+## Graphics
+
+Charts and shareable graphics built from this wiki's data. Tap an image to open it full size. The full chart set, with captions, is on [Graphs](https://github.com/mbenson8989/Texas-Election-Analysis/wiki/Graphs).
+
+### Vote-share gain bars sorted by 2022 Democratic share
+
+[![2022 Democratic share and 2026 gain, sorted by 2022 share](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_governor_2022_Dem_share_vs_gain_bar_chart.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_governor_2022_Dem_share_vs_gain_bar_chart.png)
+
+*All 254 counties sorted by 2022 Democratic vote share. Blue is the 2022 share; orange is the 2022 to 2026 gain\*. Every county gained (+2.0 to +21.4 points\*).*
+
+### Ceiling counties
+
+[![Ceiling counties Delta-G by population](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_Ceiling_Counties_DeltaG_by_Population.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_Ceiling_Counties_DeltaG_by_Population.png)
+
+*Ceiling counties: Culberson +28.70\*, Zapata +21.55\*, Hudspeth +21.27\*, Pecos +20.47\*, Crockett +20.32\*.*
+
+### Charts from the Graphs page
+
+- [County slope chart, G 2022 to G 2026\*](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_Slope_G2022_to_G2026_County_Slope_Chart.png)
+- [Stacked share bars with Democratic primary loss, by population](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_governor_stacked_share_with_Dem_primary_loss_by_population.png) and [sorted by 2022 Democratic share](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_governor_stacked_share_with_Dem_primary_loss_by_2022_Dem_share.png)
+- [17 loss counties: ΔG split into vote-share growth and primary-share loss](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_Loss17_Residual_Minus_Lost_Primary_Share.png)
+- [ΔG for all 254 counties in population order, floor and ceiling marked](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_deltaG_by_county_population_order_-_floor_Denton_ceiling_Culberson.png)
+- [Culberson County residual steps](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_Culberson_residual_steps.png)
+- [Mail-ballot share vs. residual](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_mail_ballot_share_vs_surplus_residual.png) and [early in-person plus mail share vs. residual](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/TX_early_plus_mail_share_vs_surplus_residual.png)
+
+### Ten counties: largest percent increase in Democratic governor votes
+
+These ten Texas counties had the largest percent increase in Democratic votes for governor from 2022 (Beto O'Rourke) to 2026\* (Gina Hinojosa).
+
+**How they are ranked.** `Value = (D votes 2026* − D votes 2022) ÷ D votes 2022`, shown as a percent and rounded half up to one decimal. All 254 counties were ranked from the raw SOS files (2022: election 47009; 2026\*: election 53815). Every count was rebuilt from those files and cross-checked against two earlier independent passes and the 254-county CSV, with 0 mismatches. Several of these counties start from very small 2022 counts, so a few dozen votes move the percent a lot. Statewide, Democratic governor votes rose 47.2%\*.
+
+[![Ten-county summary: largest percent increase in Democratic governor votes](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/00_Top10_Collage.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/00_Top10_Collage.png)
+
+| Rank | County | Population (2025) | Dem governor votes 2022 → 2026\* | Increase\* | Graphic |
+|---|---|---|---|---|---|
+| 1 | Ochiltree | 9,284 | 135 → 515\* (+380\*) | **+281.5%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/01_Ochiltree.png) |
+| 2 | Sherman | 2,781 | 35 → 122\* (+87\*) | **+248.6%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/02_Sherman.png) |
+| 3 | Sterling | 1,349 | 20 → 64\* (+44\*) | **+220.0%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/03_Sterling.png) |
+| 4 | Roberts | 867 | 7 → 22\* (+15\*) | **+214.3%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/04_Roberts.png) |
+| 5 | Dallam | 7,508 | 78 → 233\* (+155\*) | **+198.7%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/05_Dallam.png) |
+| 6 | Hansford | 4,944 | 91 → 253\* (+162\*) | **+178.0%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/06_Hansford.png) |
+| 7 | Moore | 21,891 | 479 → 1,329\* (+850\*) | **+177.5%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/07_Moore.png) |
+| 8 | Yoakum | 7,438 | 190 → 500\* (+310\*) | **+163.2%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/08_Yoakum.png) |
+| 9 | Gaines | 23,956 | 311 → 788\* (+477\*) | **+153.4%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/09_Gaines.png) |
+| 10 | Parmer | 9,678 | 202 → 509\* (+307\*) | **+152.0%\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/10_Parmer.png) |
+
+Data file, with the raw SOS row behind every number: [TX_top10_dem_governor_vote_increase.csv](https://github.com/mbenson8989/Texas-Election-Analysis/blob/main/graphics/top10-dem-vote-increase/TX_top10_dem_governor_vote_increase.csv). This is an observation about the numbers. Candidate choice, turnout and voters crossing party lines can all move the value, and the arithmetic cannot separate those from other causes.
+
+#### The ten graphics
+
+**1. Ochiltree County**: Democratic governor votes 135 → 515\* (+380\*); increase +281.5%\*.
+
+[![Ochiltree County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/01_Ochiltree.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/01_Ochiltree.png)
+
+**2. Sherman County**: Democratic governor votes 35 → 122\* (+87\*); increase +248.6%\*.
+
+[![Sherman County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/02_Sherman.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/02_Sherman.png)
+
+**3. Sterling County**: Democratic governor votes 20 → 64\* (+44\*); increase +220.0%\*.
+
+[![Sterling County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/03_Sterling.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/03_Sterling.png)
+
+**4. Roberts County**: Democratic governor votes 7 → 22\* (+15\*); increase +214.3%\*.
+
+[![Roberts County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/04_Roberts.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/04_Roberts.png)
+
+**5. Dallam County**: Democratic governor votes 78 → 233\* (+155\*); increase +198.7%\*.
+
+[![Dallam County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/05_Dallam.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/05_Dallam.png)
+
+**6. Hansford County**: Democratic governor votes 91 → 253\* (+162\*); increase +178.0%\*.
+
+[![Hansford County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/06_Hansford.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/06_Hansford.png)
+
+**7. Moore County**: Democratic governor votes 479 → 1,329\* (+850\*); increase +177.5%\*.
+
+[![Moore County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/07_Moore.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/07_Moore.png)
+
+**8. Yoakum County**: Democratic governor votes 190 → 500\* (+310\*); increase +163.2%\*.
+
+[![Yoakum County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/08_Yoakum.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/08_Yoakum.png)
+
+**9. Gaines County**: Democratic governor votes 311 → 788\* (+477\*); increase +153.4%\*.
+
+[![Gaines County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/09_Gaines.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/09_Gaines.png)
+
+**10. Parmer County**: Democratic governor votes 202 → 509\* (+307\*); increase +152.0%\*.
+
+[![Parmer County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/10_Parmer.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-vote-increase/10_Parmer.png)
+
+### Ten counties: largest change in Democratic share of ballots
+
+These ten Texas counties had the largest rise in the Democratic share of ballots cast, measured as Democratic votes for governor divided by total ballots cast, from 2022 to 2026\*. The bars show the Democratic vote totals; the number between them is the change in share, in percentage points.
+
+**How they are ranked.** `Value = (D votes 2026* ÷ ballots cast 2026*) − (D votes 2022 ÷ ballots cast 2022)`, in percentage points, rounded half up to one decimal; ties are ordered by the unrounded value. All 254 counties were ranked from the same raw SOS files and cross-checked with 0 mismatches. The 2026\* ballots-cast counts are the SOS election-night figures. In some counties they are lower than the number of votes cast for governor, which pushes the 2026\* share up. For example, Starr County's own canvass shows 14,930 ballots, against 13,082 in the SOS file used here. These figures will be refreshed after the state canvass.
+
+[![Ten-county summary: largest change in Democratic share of ballots](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/00_Top10_Collage.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/00_Top10_Collage.png)
+
+| Rank | County | Population (2025) | Dem governor votes 2022 → 2026\* | Ballots cast 2022 → 2026\* | Dem share of ballots 2022 → 2026\* | Change\* | Graphic |
+|---|---|---|---|---|---|---|---|
+| 1 | Zapata | 13,753 | 1,585 → 2,194\* | 3,443 → 3,255\* | 46.04% → 67.40%\* | **+21.4 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/01_Zapata.png) |
+| 2 | Starr | 66,319 | 6,455 → 10,091\* | 11,117 → 13,082\* | 58.06% → 77.14%\* | **+19.1 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/02_Starr.png) |
+| 3 | Moore | 21,891 | 479 → 1,329\* | 3,603 → 4,114\* | 13.29% → 32.30%\* | **+19.0 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/03_Moore.png) |
+| 4 | Deaf Smith | 18,626 | 635 → 1,407\* | 2,947 → 3,525\* | 21.55% → 39.91%\* | **+18.4 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/04_Deaf_Smith.png) |
+| 5 | Yoakum | 7,438 | 190 → 500\* | 1,636 → 1,778\* | 11.61% → 28.12%\* | **+16.5 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/05_Yoakum.png) |
+| 6 | Liberty | 121,364 | 3,488 → 8,694\* | 19,791 → 25,483\* | 17.62% → 34.12%\* | **+16.5 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/06_Liberty.png) |
+| 7 | Jim Hogg | 4,555 | 876 → 987\* | 1,542 → 1,351\* | 56.81% → 73.06%\* | **+16.2 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/07_Jim_Hogg.png) |
+| 8 | Waller | 69,858 | 5,100 → 11,045\* | 16,704 → 23,759\* | 30.53% → 46.49%\* | **+16.0 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/08_Waller.png) |
+| 9 | Ochiltree | 9,284 | 135 → 515\* | 2,126 → 2,332\* | 6.35% → 22.08%\* | **+15.7 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/09_Ochiltree.png) |
+| 10 | Reagan | 3,166 | 90 → 199\* | 716 → 704\* | 12.57% → 28.27%\* | **+15.7 points\*** | [PNG](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/10_Reagan.png) |
+
+Data file, with the raw SOS row behind every number: [TX_top10_dem_share_change_points.csv](https://github.com/mbenson8989/Texas-Election-Analysis/blob/main/graphics/top10-dem-share-change/TX_top10_dem_share_change_points.csv). This is an observation about the numbers, not proof of any cause.
+
+#### The ten graphics
+
+**1. Zapata County**: Democratic governor votes 1,585 → 2,194\*; Democratic share of ballots 46.04% → 67.40%\*; change +21.4 points\*.
+
+[![Zapata County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/01_Zapata.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/01_Zapata.png)
+
+**2. Starr County**: Democratic governor votes 6,455 → 10,091\*; Democratic share of ballots 58.06% → 77.14%\*; change +19.1 points\*.
+
+[![Starr County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/02_Starr.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/02_Starr.png)
+
+**3. Moore County**: Democratic governor votes 479 → 1,329\*; Democratic share of ballots 13.29% → 32.30%\*; change +19.0 points\*.
+
+[![Moore County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/03_Moore.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/03_Moore.png)
+
+**4. Deaf Smith County**: Democratic governor votes 635 → 1,407\*; Democratic share of ballots 21.55% → 39.91%\*; change +18.4 points\*.
+
+[![Deaf Smith County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/04_Deaf_Smith.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/04_Deaf_Smith.png)
+
+**5. Yoakum County**: Democratic governor votes 190 → 500\*; Democratic share of ballots 11.61% → 28.12%\*; change +16.5 points\*.
+
+[![Yoakum County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/05_Yoakum.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/05_Yoakum.png)
+
+**6. Liberty County**: Democratic governor votes 3,488 → 8,694\*; Democratic share of ballots 17.62% → 34.12%\*; change +16.5 points\*.
+
+[![Liberty County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/06_Liberty.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/06_Liberty.png)
+
+**7. Jim Hogg County**: Democratic governor votes 876 → 987\*; Democratic share of ballots 56.81% → 73.06%\*; change +16.2 points\*.
+
+[![Jim Hogg County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/07_Jim_Hogg.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/07_Jim_Hogg.png)
+
+**8. Waller County**: Democratic governor votes 5,100 → 11,045\*; Democratic share of ballots 30.53% → 46.49%\*; change +16.0 points\*.
+
+[![Waller County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/08_Waller.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/08_Waller.png)
+
+**9. Ochiltree County**: Democratic governor votes 135 → 515\*; Democratic share of ballots 6.35% → 22.08%\*; change +15.7 points\*.
+
+[![Ochiltree County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/09_Ochiltree.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/09_Ochiltree.png)
+
+**10. Reagan County**: Democratic governor votes 90 → 199\*; Democratic share of ballots 12.57% → 28.27%\*; change +15.7 points\*.
+
+[![Reagan County](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/10_Reagan.png)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/top10-dem-share-change/10_Reagan.png)
+
+### Did you know? The Guarantee Clause
+
+[![Guarantee Clause graphic](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/guarantee-clause/TX_Guarantee_Clause.jpg)](https://raw.githubusercontent.com/mbenson8989/Texas-Election-Analysis/main/graphics/guarantee-clause/TX_Guarantee_Clause.jpg)
+
+**Post text: DRAFT, NOT POSTED (277 characters; X's limit is 280):**
+
+> Did you know? It's NOT your job to prove our elections are free and fair. The Guarantee Clause puts that on the government. Trump's EO 14399 (Mar. 31, 2026, 91 FR 17125) cites it, and says the government has an "unavoidable duty" to keep public confidence in election outcomes.
+
+**Sources**
+
+- U.S. Constitution, Article IV, Section 4: "The United States shall guarantee to every State in this Union a Republican Form of Government, and shall protect each of them against Invasion; and on Application of the Legislature, or of the Executive (when the Legislature cannot be convened) against domestic Violence."
+- [Executive Order 14399, "Ensuring Citizenship Verification and Integrity in Federal Elections"](https://www.federalregister.gov/documents/2026/04/03/2026-06601/ensuring-citizenship-verification-and-integrity-in-federal-elections), signed March 31, 2026, published April 3, 2026 at 91 FR 17125 (also on [whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/03/ensuring-citizenship-verification-and-integrity-in-federal-elections/)). Its opening cites "the Federal Government's constitutional obligation to guarantee a republican form of Government to every State in the Union, U.S. Const. Art. IV, Sec. 4." Section 1 says: "The Federal Government has an unavoidable duty under Article II of the Constitution of the United States to enforce Federal law, which includes preventing violations of Federal criminal law and maintaining public confidence in election outcomes."
+- Morissa Benson's write-up: [EO 14399: They Built It Anyway](https://moebenson.substack.com/p/eo-14399-they-built-it-anyway).
+
 ## Where the method began: the Cedar County audit
 
 The method was first worked out in Morissa Benson's [Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit) in her Nebraska Election Analysis wiki. This Texas wiki applies the same approach using Texas's own numbers only.
@@ -182,7 +351,15 @@ Full details are on [Locked Texas Formula](Locked-Texas-Formula). The [README](R
 
 - [U.S. Constitution](https://www.archives.gov/founding-docs/constitution-transcript): Article IV, § 4 (Guarantee Clause) and Article II, § 3 (Take Care)
 - Executive Order 14399, "Ensuring Citizenship Verification and Integrity in Federal Elections," signed March 31, 2026, 91 Fed. Reg. 17125: [Federal Register](https://www.federalregister.gov/documents/2026/04/03/2026-06601/ensuring-citizenship-verification-and-integrity-in-federal-elections) · [official PDF](https://www.govinfo.gov/content/pkg/FR-2026-04-03/pdf/2026-06601.pdf)
-- Morissa's essay on the order: [EO 14399: They Built It Anyway](https://moebenson.substack.com/p/eo-14399-they-built-it-anyway)
+
+## Morissa Benson on Substack
+
+- [Morissa Benson's Substack](https://moebenson.substack.com/)
+- [The Back Room](https://moebenson.substack.com/p/the-back-room)
+- [Who Holds The Keys](https://moebenson.substack.com/p/who-holds-the-keys)
+- [The Election Equation. And Plan](https://moebenson.substack.com/p/the-election-equation-and-plan)
+- [EO 14399: They Built It Anyway](https://moebenson.substack.com/p/eo-14399-they-built-it-anyway)
+- [A pattern you can't unsee](https://moebenson.substack.com/p/a-pattern-you-cant-unsee)
 
 ---
 *2026 figures are unofficial until the Texas Secretary of State certifies them.*
